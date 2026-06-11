@@ -1,5 +1,5 @@
 # Header
-navname: Green Dolphin Dance
+navname: Blog Sample by CCM
 
 # navigatior items
 nav:
@@ -16,10 +16,10 @@ nav:
 favicon: /imgs/favicon.jpg
 
 # Profile
-nickname: Green Dolphin Dance
+nickname: Blog Sample by CCM
 
 ### this variable is MarkDown form.
-description: Back to the rough ground!
+description: A sample Hexo blog for portfolio review.
 avatar: /imgs/favicon.jpg
 # main menu navigation
 ## links key words should not be changed.
@@ -53,7 +53,7 @@ links:
   # Weibo:
   # WeChat:
   # Github: https://github.com/Siricee
-  rss: https://green-dolphin-dance-sample.vercel.app/atom.xml
+  rss: https://blog-sample-ccm.vercel.app/atom.xml
 
 # how links show: you have 2 choice--text or icon.
 links_text_enable: false

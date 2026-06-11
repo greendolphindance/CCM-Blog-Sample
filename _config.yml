@@ -3,17 +3,17 @@
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
-title: Green Dolphin Dance
+title: Blog Sample by CCM
 subtitle: ''
-description: 'Back to the rough ground!'
+description: 'A sample Hexo blog for portfolio review.'
 keywords:
-author: greendolphindance
+author: CCM
 language: zh-CN
 timezone: ''
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
-url: https://green-dolphin-dance-sample.vercel.app
+url: https://blog-sample-ccm.vercel.app
 root: /
 permalink: :year/:month/:day/:title/
 permalink_defaults:

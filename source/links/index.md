@@ -26,4 +26,7 @@ links:
   - name: "Hexo"
     url: "https://hexo.io"
     blogName: "Hexo"
+  - name: "Chic"
+    url: "https://github.com/Siricee/hexo-theme-Chic"
+    blogName: "hexo-theme-Chic"
 ---
