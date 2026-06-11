@@ -1,0 +1,35 @@
+timeline:
+  - date: "2026-06-11"
+    type: blog_post
+    description: 发布了《Heatmap Current Sample》。
+    link: "/2026/06/11/Heatmap-Current-Sample/"
+  - date: "2026-06-10"
+    type: blog_post
+    description: 置顶了《这个博客项目里我自己做了什么》。
+    link: "/2026/06/10/这个博客项目里我自己做了什么/"
+  - date: "2026-05-27"
+    type: blog_renovation
+    description: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+  - date: "2026-05-18"
+    type: personal_status
+    description: Curabitur blandit tempus porttitor. Maecenas faucibus mollis interdum.
+  - date: "2026-04-18"
+    type: blog_post
+    description: 发布了《Praesent Style Memo》。
+    link: "/2026/04/18/Praesent-Style-Memo/"
+  - date: "2026-03-15"
+    type: personal_status
+    description: Vestibulum id ligula porta felis euismod semper.
+  - date: "2026-02-27"
+    type: blog_renovation
+    description: Sed ut perspiciatis unde omnis iste natus error sit voluptatem.
+  - date: "2026-01-21"
+    type: blog_post
+    description: 发布了《Voluptatem Theme Note》。
+    link: "/2026/01/21/Voluptatem-Theme-Note/"
+  - date: "2025-12-24"
+    type: personal_status
+    description: Praesent commodo cursus magna, vel scelerisque nisl consectetur et.
+  - date: "2025-10-03"
+    type: blog_renovation
+    description: Donec ullamcorper nulla non metus auctor fringilla.

@@ -1,0 +1,48 @@
+chumiaochen@ChumiaodeMac-mini blog-sample % pwd
+/Volumes/UrineBag/data/Documents/blog-sample
+chumiaochen@ChumiaodeMac-mini blog-sample % ls -la
+total 888
+-rw-------    1 chumiaochen  staff    4267  6月 11 23:54 _config.yml
+drwxr-xr-x   20 chumiaochen  staff     640  6月 12 00:05 .
+drwx------@  44 chumiaochen  staff    1408  6月 11 23:39 ..
+drwxr-xr-x    9 chumiaochen  staff     288  6月 12 00:07 .git
+drwxr-xr-x    3 chumiaochen  staff      96  1月 23  2024 .github
+-rw-r--r--    1 chumiaochen  staff      82 10月 20  2023 .gitignore
+-rw-r--r--    1 chumiaochen  staff  208394  6月 11 23:55 db.json
+-rwxr-xr-x    1 chumiaochen  staff    1383  6月 10 10:24 deploy.sh
+drwxr-xr-x    4 chumiaochen  staff     128  3月 17 18:08 drafts
+-rw-r--r--    1 chumiaochen  staff       0 12月 21  2023 Icon?
+drwxr-xr-x  401 chumiaochen  staff   12832  9月 24  2025 node_modules
+-rw-------    1 chumiaochen  staff  213760  9月 24  2025 package-lock.json
+-rw-r--r--    1 chumiaochen  staff    1261  3月 24  2025 package.json
+drwxr-xr-x   22 chumiaochen  staff     704  6月 11 23:55 public
+-rw-r--r--    1 chumiaochen  staff     936  6月 11 23:48 README-sample-deploy.md
+drwxr-xr-x    5 chumiaochen  staff     160  1月 23  2024 scaffolds
+drwxr-xr-x    3 chumiaochen  staff      96  6月 10 10:23 scripts
+drwxrwxrwx   12 chumiaochen  staff     384  6月 11 23:48 source
+drwxrwxrwx    3 chumiaochen  staff      96  1月  7 20:04 themes
+-rw-r--r--    1 chumiaochen  staff      99  6月 11 23:48 vercel.json
+chumiaochen@ChumiaodeMac-mini blog-sample % git status
+On branch main
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	.github/
+	.gitignore
+	"Icon\r"
+	README-sample-deploy.md
+	_config.yml
+	deploy.sh
+	drafts/
+	package-lock.json
+	package.json
+	scaffolds/
+	scripts/
+	source/
+	themes/
+	vercel.json
+
+nothing added to commit but untracked files present (use "git add" to track)
+chumiaochen@ChumiaodeMac-mini blog-sample % 
